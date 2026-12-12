@@ -1,0 +1,4 @@
+row_id,society_recommendation,evidence_strength,new_1_0
+1,"Drug A: discontinue at least 72 h before the procedure; consider a drug level if less than 72 h.",IIC,0
+2,"Drug A: a residual drug level below threshold X is acceptable before the procedure.",IIC,1
+3,"Drug B: avoid the procedure in patients with severe renal impairment.",IIC,1

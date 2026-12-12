@@ -1,0 +1,3 @@
+pair_id,reference,protocol
+pair_A,reference_rows_example.csv,local_protocol_example.txt
+pair_B,reference_rows_example.csv,local_protocol_example.txt
